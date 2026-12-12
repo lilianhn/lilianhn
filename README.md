@@ -6,6 +6,7 @@ I'm currently majoring in Computational Biology at Columbia University. I want t
 
 ### VariantAtlas
 A full-stack web app, built with a teammate, for exploring ClinVar genetic variants, proteins, and AlphaMissense pathogenicity predictions. I developed the Flask routes, SQL queries, and interface, extended the PostgreSQL database with full-text search and a PL/pgSQL validation trigger, and wrote a Python pipeline that loaded 212K protein features from UniProt.
+[Demo](https://project1-web-762346844715.us-east1.run.app/)
 `Python` `Flask` `PostgreSQL` `SQL` `HTML/CSS`
 
 ### Long-Read Genome Analysis: Genotyping, Imputation & Polygenic Scores
