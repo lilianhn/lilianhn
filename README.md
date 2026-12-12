@@ -2,7 +2,7 @@
 
 I'm currently majoring in Computational Biology at Columbia University. I want to explore how to bring data and biology together more efficiently. My long-term goal is to help advance biotechnology and speed up drug development by turning complex biological data into insights scientists can act on.
 
-## Some projects!
+## Projects
 
 ### VariantAtlas
 A full-stack web app, built with a teammate, for exploring ClinVar genetic variants, proteins, and AlphaMissense pathogenicity predictions. I developed the Flask routes, SQL queries, and interface, extended the PostgreSQL database with full-text search and a PL/pgSQL validation trigger, and wrote a Python pipeline that loaded 212K protein features from UniProt.
