@@ -1,4 +1,4 @@
-# Hi, I'm Lilian! 🦁
+# Helloo, I'm Lilian! 🦁
 
 I'm currently majoring in Computational Biology at Columbia University. I want to explore how to bring data and biology together more efficiently. My long-term goal is to help advance biotechnology and speed up drug development by turning complex biological data into insights scientists can act on.
 
